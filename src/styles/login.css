@@ -1,0 +1,63 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1f3c4a, #0f2027);
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.login-card {
+  width: 360px;
+  padding: 2.5rem;
+  border-radius: 14px;
+  background: rgba(30, 41, 59, 0.95);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+}
+
+.login-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #e5e7eb;
+}
+
+.login-field {
+  margin-bottom: 1.4rem;
+}
+
+.p-inputtext,
+.p-password-input {
+  background-color: #0b1220;
+  border: 1px solid #334155;
+  color: #e5e7eb;
+}
+
+.p-inputtext:focus,
+.p-password-input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 1px #60a5fa;
+}
+
+.p-button {
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+/* Garante largura igual para InputText e Password */
+.login-field .p-inputtext,
+.login-field .p-password,
+.login-field .p-password-input {
+  width: 100%;
+}
+
+/* Ajusta o container interno do Password */
+.login-field .p-password {
+  display: flex;
+}
+
+.login-button .p-button-icon {
+  color: #ffffff;
+}
