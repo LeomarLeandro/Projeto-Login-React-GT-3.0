@@ -1,16 +1,91 @@
-# React + Vite
+# 🔐 Tela de Login com Dashboard Protegido (React + PrimeReact)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido com **React** com foco em **estilização, interatividade, controle de acesso e rotas protegidas**, utilizando **PrimeReact**, **CSS tradicional** e **React Router**.
 
-Currently, two official plugins are available:
+Este projeto simula um fluxo real de autenticação, onde o usuário só consegue acessar o **Dashboard** após realizar login com sucesso.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+📚 Objetivo do Projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este projeto foi criado como atividade prática para reforçar conceitos de:
 
-## Expanding the ESLint configuration
+  - Estilização em React
+  - Uso de bibliotecas de componentes
+  - Interatividade em formulários
+  - Controle de autenticação
+  - Estruturação de aplicações React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Preview
+
+> Tela de Login com validação, ícone de mostrar/ocultar senha e layout moderno em dark mode.
+![img do projeto](login-print.png)
+
+---
+
+## 🚀 Funcionalidades
+
+- ✅ Tela de Login estilizada com PrimeReact  
+- ✅ Inputs de E-mail e Senha padronizados  
+- ✅ Mostrar / ocultar senha  
+- ✅ Validação de campos obrigatórios  
+- ✅ Feedback visual (loading e mensagens)  
+- ✅ Autenticação simulada  
+- ✅ Dashboard acessível apenas após login  
+- ✅ Rotas protegidas  
+- ✅ Logout com redirecionamento  
+- ✅ Estilização personalizada com CSS  
+
+---
+
+🔑 Acesso (Login Simulado)
+
+Para acessar o Dashboard, utilize credenciais válidas definidas no código
+(login apenas para fins de estudo, sem backend).
+
+---
+
+## 🧠 Conceitos aplicados
+
+- Componentização com React
+- Context API para controle de autenticação
+- Rotas protegidas com React Router
+- Navegação programática
+- Integração de biblioteca de UI (PrimeReact)
+- Uso de PrimeIcons
+- Estilização com CSS externo
+- Boas práticas de organização de pastas
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **React**
+- **PrimeReact**
+- **PrimeIcons**
+- **React Router DOM**
+- **CSS3**
+- **Vite**
+
+---
+
+## 📂 Estrutura de Pastas
+
+```text
+src/
+├── context/
+│   └── AuthContext.jsx
+├── pages/
+│   ├── Login.jsx
+│   └── Dashboard.jsx
+├── routes/
+│   └── PrivateRoute.jsx
+├── styles/
+│   └── login.css
+├── App.jsx
+└── main.jsx
+````
+
+
